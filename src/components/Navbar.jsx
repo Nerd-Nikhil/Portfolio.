@@ -43,7 +43,7 @@ export default function Navbar() {
       <div className="hidden md:flex items-center gap-8">
         <a href="#home" className="text-sm font-medium text-[#111113] hover:text-[#6D28D9] transition-colors">Home</a>
         <a href="#projects" className="text-sm font-medium text-[#6B6B75] hover:text-[#6D28D9] transition-colors">Projects</a>
-        <a href="#skills" className="text-sm font-medium text-[#6B6B75] hover:text-[#6D28D9] transition-colors">About</a>
+        <a href="#skills" className="text-sm font-medium text-[#6B6B75] hover:text-[#6D28D9] transition-colors">Skills</a>
         <a 
           href="https://www.linkedin.com/in/nikhil-kumar-57b161199/" 
           className="ml-2 text-sm font-medium text-white bg-[#6D28D9] px-4 py-2 rounded-lg hover:bg-[#5b1fc2] transition-colors"

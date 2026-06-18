@@ -5,12 +5,22 @@ const skillCategories = [
   {
     id: 'frontend',
     title: 'Frontend',
-    skills: ['JavaScript', 'ReactJS', 'NextJS', 'CSS3']
+    skills: ['JavaScript', 'ReactJS', 'GSAP','Tailwind', 'ShadcnUi']
   },
   {
     id: 'backend',
     title: 'Backend',
-    skills: ['NodeJs', 'MongoDB', 'ExpressJS', 'Vercel']
+    skills: ['NodeJs', 'MongoDB', 'ExpressJS']
+  },
+  {
+    id: 'Version control deployment',
+    title: 'Version control ',
+    skills: ['Git','Github']
+  },
+  {
+    id: 'Deployment',
+    title: 'Deployment',
+    skills: ['Render', 'Vercel']
   },
   {
     id: 'soft-skills',

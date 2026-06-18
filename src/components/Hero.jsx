@@ -13,14 +13,14 @@ const Hero = () => {
           </h2>
           
           <h1 className="text-[#24262f] tracking-tight font-bold text-[42px] sm:text-[54px] md:text-[64px] lg:text-[80px] leading-[1.1]">
-            <span className="text-[#6e06f2]">Front</span>end Developer
+            <span className="text-[#6e06f2]">Full</span>stack Developer
           </h1>
         </div>
         
         <div>
           
           <p className="text-[#4e535a] text-base md:text-lg lg:text-xl max-w-xl mx-auto md:mx-0 leading-relaxed">
-            I'm a frontend developer based in India. I'll help you build beautiful
+            I'm a fullstack developer based in India. I'll help you build beautiful
             websites your users will love.
           </p>
         </div>

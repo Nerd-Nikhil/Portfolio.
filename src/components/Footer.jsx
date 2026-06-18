@@ -32,7 +32,7 @@ export default function Footer() {
         <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
           <a href="#home" className="text-sm font-medium text-[#6B6B75] hover:text-[#111113] transition-colors">Home</a>
           <a href="#projects" className="text-sm font-medium text-[#6B6B75] hover:text-[#111113] transition-colors">Projects</a>
-          <a href="#skills" className="text-sm font-medium text-[#6B6B75] hover:text-[#111113] transition-colors">About</a>
+          <a href="#skills" className="text-sm font-medium text-[#6B6B75] hover:text-[#111113] transition-colors">Skills</a>
           <a href="#contact" className="text-sm font-medium text-[#6B6B75] hover:text-[#111113] transition-colors">Contact</a>
         </div>
 
