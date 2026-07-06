@@ -27,12 +27,12 @@ const Hero = () => {
 
         
         <div className="flex flex-wrap justify-center md:justify-start items-center gap-4">
-          <button className="px-6 py-3.5 md:px-8 md:py-4 rounded-xl text-white bg-[#6e06f2] font-semibold text-sm md:text-base shadow-lg shadow-purple-200 hover:bg-[#5b05cc] hover:shadow-xl transition-all duration-300 cursor-pointer">
+          <a href="https://www.linkedin.com/in/nikhil-kumar-57b161199/" className="px-6 py-3.5 md:px-8 md:py-4 rounded-xl text-white bg-[#6e06f2] font-semibold text-sm md:text-base shadow-lg shadow-purple-200 hover:bg-[#5b05cc] hover:shadow-xl transition-all duration-300 cursor-pointer">
             Get In Touch
-          </button>
-          <button className="px-6 py-3.5 md:px-8 md:py-4 border border-gray-300 rounded-xl text-[#24262f] font-semibold text-sm md:text-base hover:bg-gray-100 transition-all duration-300 cursor-pointer">
+          </a>
+          <a href="#projects" className="px-6 py-3.5 md:px-8 md:py-4 border border-gray-300 rounded-xl text-[#24262f] font-semibold text-sm md:text-base hover:bg-gray-100 transition-all duration-300 cursor-pointer">
             Browse Projects
-          </button>
+          </a>
         </div>
       </div>
 
